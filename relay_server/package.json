@@ -1,0 +1,12 @@
+{
+  "name": "iron-lane-relay",
+  "version": "1.0.0",
+  "description": "Lightweight WebSocket 1v1 Quick-Match & Room-Code Relay for Iron Lane MOBA on Render.com",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
